@@ -1,0 +1,18 @@
+# Gradle build outputs
+.gradle/
+build/
+
+# Local task storage
+data/tasks.txt
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS junk files
+.DS_Store
+Thumbs.db
